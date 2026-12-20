@@ -2,7 +2,7 @@
 
 A multi-threaded TCP server and two terminal clients (admin and student) for registering in AUB ECE courses.
 Requests and responses are JSON messages over sockets, and the server keeps courses and students in SQLite.
-Built for EECE 350 (Computer Networks) at AUB, spring 2025, by a team of two.
+Built for EECE 350 (Computer Networks) at AUB, spring 2025.
 
 ## How it works
 
@@ -47,10 +47,3 @@ The database is created on first start with a default `admin` account; its passw
 - The schedule check compares schedule strings exactly, so overlapping but differently written time slots
   are not caught.
 - Each response is read with a single `recv(4096)`, so very large course lists could be cut off.
-
-## Team
-
-Forked from [MohamadNasrallah/course-registration-demo](https://github.com/MohamadNasrallah/course-registration-demo).
-
-- Ahmad860187 (me): the server, database layer and both clients, per the commit history.
-- MohamadNasrallah: project setup, the project brief and report, and the original README.
